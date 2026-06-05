@@ -1,0 +1,107 @@
+*{
+    box-sizing: border-box;
+}
+/*Адаптивность*/
+.hello{
+    width: 100%;
+    height: 100px;
+}
+/*Блоки*/
+.all{
+    float: inline-start;
+    width: 100%;
+    background-color: darkgrey;
+    padding: 10px;
+}
+/*Имя*/
+.name{
+    margin-right: 18%;
+    float: left;
+}
+.nam1{
+    margin-bottom: 0.5%;
+    float: left;
+    width: 80%;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+/*Фамилия*/
+.fname{
+    margin-right: 15.8%;
+    float: left;
+}
+.nam2{
+    margin-bottom: 0.5%;
+    float: left;
+    width: 80%;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+/*Город*/
+.city{
+    margin-right: 17.3%;
+    float: left;
+}
+.nam3{
+    margin-bottom: 0.5%;
+    float: left;
+    width: 80%;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+/*Сообщение*/
+.di{
+    margin-right: 14.8%;
+    float: left;
+}
+.nam4{
+    margin-bottom: 0.5%;
+    float: left;
+    width: 79.9%;
+    height: 250px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+/*Отправить*/
+.ot{
+    width: 15%;
+    height: 40px;
+    background-color: chartreuse;
+    border-radius: 10px;
+    border: 1px solid chartreuse;
+}
+
+
+@media(max-width:600px){
+    .hello{
+        width: 100%;
+        height: auto;
+    }
+    .all{
+        width: 100%;
+        padding: 10px;
+        height: auto;
+    }
+    .name{
+        width: 100%;
+    }
+    .nam1{
+        width: 100%;
+    }
+    .nam2{
+        width: 100%;
+    }
+    .nam3{
+        width: 100%;
+    }
+    .nam4{
+        width: 100%;
+    }
+    .ot{
+        width: 100%;
+    }
+}
